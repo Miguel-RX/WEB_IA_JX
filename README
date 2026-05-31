@@ -1,0 +1,67 @@
+# Sistema de Detección Facial
+
+## Requisitos
+
+- Python 3.11
+- Cámara web
+- Dependencias indicadas en `requirements.txt`
+
+## Instalación
+
+Ubicarse en la carpeta raíz del proyecto y ejecutar:
+
+```bash / terminal
+pip install -r backend/requirements.txt
+```
+
+o, si tienes varias versiones de Python instaladas:
+
+```bash / terminal
+py -3.11 -m pip install -r backend/requirements.txt
+```
+
+## Dependencias utilizadas
+
+```txt
+flask
+opencv-python
+mediapipe==0.10.9
+```
+
+## Ejecutar el Backend
+
+Desde la carpeta raíz del proyecto:
+
+```bash / terminal
+py -3.11 -m backend.app
+```
+
+Si todo funciona correctamente, aparecerá un mensaje similar a:
+
+```txt
+* Running on http://127.0.0.1:5000
+```
+
+## Acceso
+
+Servidor local:
+
+```txt
+http://127.0.0.1:5000
+```
+
+## Funcionalidades
+
+- Detección de uso de mascarilla mediante OpenCV.
+- Detección de emociones mediante MediaPipe Face Mesh.
+- Streaming de video en tiempo real mediante Flask.
+
+## Archivos necesarios
+
+El proyecto utiliza un modelo LBPH previamente entrenado, puede ser reemplazado o mejorado para más precision, contactar con el creador para brindar el XML:
+
+```text
+backend/face_mask_model.xml
+```
+
+Este archivo debe estar presente para que funcione la detección de mascarillas.

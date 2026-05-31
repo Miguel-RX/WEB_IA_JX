@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+
+    <title>Detector Facial IA</title>
+
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js"></script>
+</head>
+
+<body class="bg-light">
+
+    <!-- Encabezado -->
+
+    <div class="header">
+        <div class="container text-center">
+            <h1 class="fw-bold mb-2">
+                Sistema Inteligente de Detección Facial V
+            </h1>
+        </div>
+    </div>
+
+    <!-- Contenido -->
+    <div class="container py-5">
+
+        <div class="row g-4">
+
+            <!-- MASCARILLA -->
+            <div class="col-lg-6">
+
+                <div class="card border-0 shadow-lg h-100">
+
+                    <div class="card-header bg-primary text-white">
+                        <h4 class="mb-0">
+                            Detección de Mascarilla
+                        </h4>
+                    </div>
+
+                    <div class="card-body text-center">
+
+                        <div class="video-box">
+
+                            <img
+                                id="camaraMascarilla"
+                                src="assets_V/IA_voy_V.webp"
+                                class="img-fluid rounded border"
+                                alt="Vista previa">
+
+                        </div>
+
+                        <div class="d-flex justify-content-center gap-2">
+
+                            <button
+                                class="btn btn-success"
+                                onclick="iniciarMascarilla()">
+
+                                <i class="bi bi-play-fill"></i>
+                                Iniciar
+
+                            </button>
+
+                            <button
+                                class="btn btn-danger"
+                                onclick="detenerMascarilla()">
+
+                                <i class="bi bi-stop-fill"></i>
+                                Detener
+
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- EMOCIONES -->
+            <div class="col-lg-6">
+
+                <div class="card border-0 shadow-lg h-100">
+
+                    <div class="card-header bg-warning">
+                        <h4 class="mb-0">
+                            Detección de Emociones
+                        </h4>
+                    </div>
+
+                    <div class="card-body text-center">
+
+                        <div class="video-box">
+
+                            <img
+                                id="camaraEmociones"
+                                src="assets_V/YO_xd.jpg"
+                                class="img-fluid rounded border"
+                                alt="Video emociones">
+
+                        </div>
+
+                        <div class="d-flex flex-wrap justify-content-center gap-2">
+
+                            <button
+                                class="btn btn-success"
+                                onclick="iniciarEmociones()">
+
+                                <i class="bi bi-play-fill"></i>
+                                Iniciar
+
+                            </button>
+
+                            <button
+                                class="btn btn-danger"
+                                onclick="detenerEmociones()">
+
+                                <i class="bi bi-stop-fill"></i>
+                                Detener
+
+                            </button>
+
+                            <button
+                                class="btn btn-warning"
+                                onclick="recalibrarEmociones()">
+
+                                <i class="bi bi-arrow-clockwise"></i>
+                                Recalibrar
+
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>
